@@ -7,7 +7,7 @@ Jag har lärt mig några få ste i JS, för att kunna göra animationer och knap
 ## Nästa gång ?
 Nästa gång ska jag arbeta vidare på menyn och försöka välja en annan font. Jag ska öven göra så att kanpparna är tryckbara och att animationer fungerar.
 
-##2018-02-02
+## 2018-02-02
 
 ## Vad har jag gjort ?
 Idag har jag anpassat min sida till mobila enheter. Har även hittat en fin färgskala som jag tänker använda. Jag redigerade också en bild i PS som jag tänker ha som banner. Försökte också få in en meny ikon nu på slutet. 
@@ -18,7 +18,7 @@ Har inte lärt mig så mycket idag, mest repiterat gamla kunskaper. Jag hade gl�
 ## Nästa gång ?
 Nästa gång ska jag anpassa sidan mer till mobila enheter.
 
-##2018-01-26
+## 2018-01-26
 
 ## Vad har jag gjort ?
 Idag har jag satt upp allt nödvändigt för att börja koda websidan, så som grid, css och html
