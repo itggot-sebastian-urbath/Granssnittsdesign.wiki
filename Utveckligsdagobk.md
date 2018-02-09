@@ -1,4 +1,16 @@
 ## Vad har jag gjort ?
+Idag har jag jobbat vidare på min sida, Jag har även fixat grunderna till Js.Jag har även fixat i ordning mitt html dokument eftersom det var väldigt rörigt.
+
+## lärt dig/ svårt ?
+Jag har lärt mig några få steg i JS, för att kunna göra animationer och knappar att trycka på, som jag sedan kommer att implementera på min sida.
+
+## Nästa gång ?
+Nästa gång ska jag arbeta vidare på menyn och försöka välja en annan font. Jag ska öven göra så att kanpparna är tryckbara och att animationer fungerar. Eftersom jag inte han göra detta denna veckan.
+
+## 2018-02-09
+
+
+## Vad har jag gjort?
 Idag har jag jobbat vidare på min sida, jag har försökt att ladda ner en font men den var i ett konstigt format så den blev väldigt liten och hade dålig upplösning, så jag fick nöja mig med aral för tillfället. Jag har även börjat att göra en miny i sidan som ska ha animationer i js.
 
 ## lärt dig/ svårt ?
