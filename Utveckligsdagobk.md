@@ -7,7 +7,7 @@ Jag har lärt mig steg i JS, för att kunna göra animationer och knappar att tr
 ## Nästa gång ?
 Nästa gång ska jag arbeta vidare på menyn och försöka välja en annan font.
 
-##2018-03-02
+## 2018-03-02
 
 ## Vad har jag gjort ?
 Idag har jag jobbat vidare på min sida, Jag har även fixat grunderna till Js.Jag har även fixat i ordning mitt html dokument eftersom det var väldigt rörigt.
