@@ -1,4 +1,16 @@
 ## Vad har jag gjort ?
+Idag har jag jobbat vidare på min sida, Jag en tryckbar meny med fungerande och bra animationer.
+
+## lärt dig/ svårt ?
+Jag har lärt min om opacity och att man inte behöver display none och kan istället skriva opacity 0. Lärde mig också att man inte kan animera disply utan för att kunna göra det får man ta bort display none.
+
+## Nästa gång ?
+JAg ska försöka välja och ladda ner en annan font än areal.
+
+## 2018-03-16
+
+
+## Vad har jag gjort ?
 Idag har jag jobbat vidare på min sida, Jag har även fixat Js, så nu har jag en tryckbar meny.
 
 ## lärt dig/ svårt ?
